@@ -213,6 +213,21 @@
       "type": "weekender",
       "image": "assets/images/events/anniversaire-zouk-quebec.jpg",
       "imageAlt": ""
+    },
+    {
+      "title": "Session de WCS / ZOUK",
+      "url": "https://www.facebook.com/events/1811096283279629/1811096286612962/",
+      "date": "2027-01-11",
+      "endDate": "",
+      "time": "18h30",
+      "location": "Qu\u00E9bec",
+      "dance": [
+        "WCS",
+        "Zouk"
+      ],
+      "type": "session",
+      "image": "assets/images/events/session-de-wcs-zouk.jpg",
+      "imageAlt": ""
     }
   ]
 }
